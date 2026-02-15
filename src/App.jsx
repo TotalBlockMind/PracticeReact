@@ -4,7 +4,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom'
 
 const App = () => {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename='/PracticeReact'>
       <div className='h-screen w-full'> 
         <Routes>
           <Route path="/" element={<Home />} />
